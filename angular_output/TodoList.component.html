@@ -1,0 +1,8 @@
+<div>
+  <h1>List</h1>
+  <ul>
+  <li *ngFor="let todo of todos" >{{  todo  }}</li>
+  </ul>
+  <input type="text" [(ngModel)]="newTodo" />
+  <button (click)="addTodo()">Add Todo</button>
+  </div>
